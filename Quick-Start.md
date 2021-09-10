@@ -6,7 +6,12 @@ TODO
 
 ### macOS
 
-TODO
+* Download the Darwin build on the [V2.0 Beta page](https://github.com/Brightspace/bmx/releases/tag/v2.0.1-beta) page
+* Rename `bmx_darwin_amd64` or however the executable is named to `bmx`
+* Move the file to `/usr/local/bin/` -> if the executable is in your downloads directory run `mv ~/Downloads/bmx /usr/local/bin`
+* Open you terminal and run the executable `/usr/local/bin/bmx`, likely it will be blocked from running due to an unidentified developer
+* If blocked, go into Mac  Security and Privacy settings to override block
+* You should now be able to run `bmx` in your terminal
 
 ### Windows 10 (x64)
 
