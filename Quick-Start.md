@@ -4,7 +4,7 @@
 
 These steps were tested on a Ubuntu distro running on WSL2.
 * Start in your home directory `cd ~`
-* Download the BMX Linux binary `wget https://github.com/Brightspace/bmx/releases/download/v2.0.1/bmx_2.0.1_linux_amd64.zip --no-check-certificate`
+* Download the BMX Linux binary `wget https://github.com/Brightspace/bmx/releases/download/v2.0.1/bmx_2.0.1_linux_amd64.zip`
 * Unzip BMX to temporary directory `unzip bmx_2.0.1_linux_amd64.zip -d ./bmx`
 * Remove the zip file `rm bmx_2.0.1_linux_amd64.zip`
 * Move to the BMX directory `cd bmx`
