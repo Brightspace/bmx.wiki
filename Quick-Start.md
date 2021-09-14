@@ -4,14 +4,16 @@
 
 These steps were tested on a Ubuntu distro running on WSL2.
 * Start in your home directory `cd ~`
-* Download BMX `wget https://github.com/Brightspace/bmx/releases/download/v2.0.1/bmx_2.0.1_linux_amd64.zip --no-check-certificate`
+* Download the BMX Linux binary `wget https://github.com/Brightspace/bmx/releases/download/v2.0.1/bmx_2.0.1_linux_amd64.zip --no-check-certificate`
 * Unzip BMX to temporary directory `unzip bmx_2.0.1_linux_amd64.zip -d ./bmx`
 * Remove the zip file `rm bmx_2.0.1_linux_amd64.zip`
 * Move to the BMX directory `cd bmx`
 * Rename the BMX binary `mv bmx_v2.0.1 bmx`
 * Move the binary to your application directory `sudo mv bmx /usr/local/bin`
 * Delete the temporary directory `rm -R bmx`
-* Confirm installation `bmx version`
+* Confirm the installation `bmx version`
+
+If you create a config file, do not set `allow_project_configs=true`. There is a bug affecting BMX on Linux that causes BMX to crash when this property is enabled.
 
 ### macOS
 
