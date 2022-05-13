@@ -9,7 +9,9 @@ This document contains differences between using `bmx print` and `bmx write`
 
 Example usage:
 
-TODO
+```ps1
+bmx print --account my-account | iex
+```
 
 ## Write
 
