@@ -18,6 +18,7 @@ If you create a config file, do not set `allow_project_configs=true`. There is a
 ### macOS
 
 * Download the Darwin build on the [V2.0 Beta page](https://github.com/Brightspace/bmx/releases/tag/v2.0.1-beta) page
+* UPDATE Monterey > The file is seen as a Document. After download the file must be changed to an Executable file with: `chmod a+x bmx`
 * Rename `bmx_darwin_amd64` or however the executable is named to `bmx`
 * Move the file to `/usr/local/bin/` -> if the executable is in your downloads directory run `mv ~/Downloads/bmx /usr/local/bin`
 * Open you terminal and run the executable `/usr/local/bin/bmx`, likely it will be blocked from running due to an unidentified developer
